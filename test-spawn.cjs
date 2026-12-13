@@ -1,0 +1,13 @@
+const { spawn } = require('child_process');
+const path = require('path');
+const exe = require.resolve('@esbuild/win32-x64/esbuild.exe');
+console.log('resolved exe:', exe);
+const fs = require('fs');
+console.log('exists:', fs.existsSync(exe));
+const p = spawn(exe, ['--service=0.25.12', '--ping'], { stdio: ['pipe', 'pipe', 'pipe'] });
+p.stdin.end();
+let out = '', err = '';
+p.stdout.on('data', d => out += d);
+p.stderr.on('data', d => err += d);
+p.on('error', e => console.log('SPAWN ERROR:', e.message));
+p.on('close', (code, sig) => console.log('CLOSE', code, sig, 'OUT:', JSON.stringify(out), 'ERR:', JSON.stringify(err)));

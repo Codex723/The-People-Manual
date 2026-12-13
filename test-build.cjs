@@ -1,0 +1,1 @@
+require('esbuild').build({ bundle: true, write: false, stdin: { contents: 'const x=1', loader: 'js' } }).then(r => console.log('OK', JSON.stringify(r.outputFiles?.[0]?.code))).catch(e => { console.error('ERR:', e.message); process.exit(1); });

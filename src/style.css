@@ -7,7 +7,8 @@ p{margin-bottom:14px;max-width:62ch}small,.fine{color:var(--taupe);font-size:.8r
 .w{width:min(1100px,100% - 40px);margin:auto}.row{display:flex;justify-content:space-between;align-items:center;gap:16px}
 nav{position:sticky;top:0;z-index:5;background:#f8f4ecf2;border-bottom:1px solid #75696033;padding:12px 0;font-size:.85rem;font-weight:600}nav .row{flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;font-size:1.3rem}.brand img{width:34px}.links{display:flex;gap:24px}.links a:hover,[aria-current]{color:var(--plum);border-bottom:2px solid var(--gold)}.menu{display:none}
-main{animation:in .6s ease}@keyframes in{from{opacity:0}}
+main{animation:in .6s ease;flex:1}@keyframes in{from{opacity:0}}
+#root{display:flex;flex-direction:column;min-height:100vh}
 section{padding:68px 0}.tint{background:var(--sand)}.head{margin-bottom:28px}
 .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding:64px 0}.hero p{font-size:1.08rem}
 .pic{overflow:hidden;border-radius:4px;background:#e4dacb}.pic img{width:100%;height:100%;object-fit:cover;display:block}.pic span{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px dashed var(--taupe);font-size:.75rem}

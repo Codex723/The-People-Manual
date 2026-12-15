@@ -22,7 +22,7 @@ const Home=()=><HomeFx
  news={<section className="news"><div className="w"><h2>Letters on understanding people</h2><p>New ebooks, insights and publishing updates.</p><Form label="Subscribe"/></div></section>}/>;
 function Library({initial}){
  const [q,setQ]=useState(''),[cat,setCat]=useState(initial||'');
- const found=books.filter(b=>(!cat||b.cat===cat)&&(b.title+b.short+catName(b.cat)).toLowerCase().includes(q.toLowerCase()));
+ const found=books.filter(b=>(!cat||b.cat===cat||(b.also||[]).includes(cat))&&(b.title+b.short+catName(b.cat)).toLowerCase().includes(q.toLowerCase()));
  return <Section title="Explore ebooks"><div className="filters"><input type="search" placeholder="Search by title or topic" aria-label="Search ebooks" value={q} onChange={e=>setQ(e.target.value)}/><select aria-label="Category" value={cat} onChange={e=>setCat(e.target.value)}><option value="">All categories</option>{categories.map(([id,n])=><option key={id} value={id}>{n}</option>)}</select></div><div className="grid">{found.map(b=><Card key={b.id} b={b}/>)}</div>{!found.length&&<p>No ebooks match. Try another word or category.</p>}</Section>}
 function Book({id}){
  const b=books.find(x=>x.id===id); if(!b)return <Section title="Ebook not found"><a className="link" href="#/ebooks">Browse all ebooks</a></Section>;

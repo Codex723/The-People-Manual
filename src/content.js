@@ -22,7 +22,7 @@ chapters:['Introduction','What Attraction Really Is','Understanding Yourself Fir
 pages:'17',cover:'/images/cover-attraction-dating-intimacy.jpg'});
 
 // Real book, in Human Psychology (replaces that sample). Also listed under Communication and Personal Development.
-books.push({id:'psychology',cat:'psychology',format:'PDF',price:'',whopUrl:'',
+books.push({id:'psychology',cat:'psychology',format:'PDF',price:'$9.99',whopUrl:'https://whop.com/the-people-manual/the-art-of-understanding-people/',
 title:'The Art of Understanding People',
 subtitle:'Human behaviour, emotional intelligence, communication and the psychology behind why people do what they do.',
 short:'A guide to reading people, listening well and handling conflict and boundaries.',
@@ -32,8 +32,8 @@ audience:'Adults who want to understand others better, at work, at home and in f
 chapters:['Why Understanding People Matters','Understanding Human Behaviour','Why People Think and Act Differently','Reading Emotions and Social Cues','Personality, Temperament and Individual Differences',"Understanding What People Don't Say",'Emotional Intelligence','The Psychology of Communication','Listening and Making People Feel Understood','Trust, Respect and Human Connection','Conflict, Misunderstandings and Difficult People','Boundaries and Emotional Manipulation','Becoming Better at Understanding Others','The 30-Day Human-Understanding Challenge','Glossary of Key Terms','References and Further Reading'],
 pages:'68',cover:'/images/cover-art-of-understanding-people.jpg',also:['communication','growth']});
 
-// Real book, in Family & Parenting. No price or store link until confirmed.
-books.push({id:'family',cat:'family',format:'PDF',price:'',whopUrl:'',
+// Real book, in Family & Parenting.
+books.push({id:'family',cat:'family',format:'PDF',price:'$9.99',whopUrl:'https://whop.com/the-people-manual/understanding-family-parenting/',
 title:'Understanding Family & Parenting',
 subtitle:'A practical, respectful guide to stronger bonds across generations: connection, boundaries, communication and care at every age.',
 short:'Connection, listening, boundaries, routines and repair in family life, at every age.',
@@ -43,8 +43,8 @@ audience:'Parents, carers, grandparents and other adults in family life.',
 chapters:['What Family Means','Attachment and Connection','Listening First','Everyday Rituals','Boundaries With Warmth','Guiding Behaviour Without Fear','Siblings and Differences','Teenagers: Letting Go, Staying Close','Grandparents and Elders','Conflict and Repair','Routines, Screens, Money and Hard Seasons','Practical Scripts, Scenarios and Exercises','Glossary','Sources & Further Reading'],
 pages:'63',cover:'/images/cover-family-parenting.jpg'});
 
-// Real book, in Communication. No price or store link until confirmed.
-books.push({id:'communication',cat:'communication',format:'PDF',price:'',whopUrl:'',
+// Real book, in Communication.
+books.push({id:'communication',cat:'communication',format:'PDF',price:'$9.99',whopUrl:'https://whop.com/the-people-manual/understanding-communication/',
 title:'Understanding Communication',
 subtitle:'Practical speaking, writing and difficult-conversation scripts for real situations.',
 short:'Structures and example words for emails, calls, meetings, interviews and awkward conversations.',
@@ -54,8 +54,8 @@ audience:'Adults who want to be understood clearly and respectfully, at work and
 chapters:['Speaking Clearly in Real Situations','Putting What You Say in Order','Emails and Messages That Land','Phone and Video Calls Without the Awkwardness','Asking for Things and Everyday Negotiation','Giving Instructions and Teaching Something Well','Meetings and Presentations That Land','Apologising and Delivering Bad News','Introductions and Interviews','Speaking to a Group When Nerves Show Up','Digital Etiquette: Chats, Groups and Social Spaces','Practical Scripts, Scenarios and Exercises','Glossary','Sources & Further Reading'],
 pages:'69',cover:'/images/cover-communication.jpg'});
 
-// Real book, in Personal Development. No price or store link until confirmed.
-books.push({id:'growth',cat:'growth',format:'PDF',price:'',whopUrl:'',
+// Real book, in Personal Development.
+books.push({id:'growth',cat:'growth',format:'PDF',price:'$9.99',whopUrl:'https://whop.com/the-people-manual/understanding-personal-development/',
 title:'Understanding Personal Development',
 subtitle:'A practical guide to goals, habits, time and systems that fit real life.',
 short:'Goals, habits, weekly planning, learning, energy and reviews: systems, not a new personality.',

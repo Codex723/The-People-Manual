@@ -1,3 +1,16 @@
 node_modules
 dist
 private
+
+# Local run artifacts
+*.log
+*.bat
+
+# Secrets and local config
+.env
+.env.*
+
+# Paid ebook files are never committed
+*.pdf
+
+.DS_Store

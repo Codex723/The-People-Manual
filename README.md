@@ -20,18 +20,18 @@ placeholder titles, and no invented prices or testimonials.
   the book page.
 - **The Art of Understanding People**: human behaviour, emotional
   intelligence, communication and the psychology behind why people do what
-  they do. 68 pages. $9.99 one time, with checkout and delivery handled by
+  they do. 68 pages. $4.99 one time, with checkout and delivery handled by
   the store linked from the book page.
 
 - **Understanding Family & Parenting**: connection, listening, boundaries,
-  routines and repair in family life. 63 pages. $9.99 one time, with
+  routines and repair in family life. 63 pages. $4.99 one time, with
   checkout and delivery handled by the store linked from the book page.
 - **Understanding Communication**: practical speaking, writing and
-  difficult-conversation scripts for real situations. 69 pages. $9.99 one
+  difficult-conversation scripts for real situations. 69 pages. $4.99 one
   time, with checkout and delivery handled by the store linked from the
   book page.
 - **Understanding Personal Development**: goals, habits, time and systems
-  that fit real life. 65 pages. $9.99 one time, with checkout and delivery
+  that fit real life. 65 pages. $4.99 one time, with checkout and delivery
   handled by the store linked from the book page.
 
 Categories without a published ebook show an honest coming-soon state.

@@ -1,5 +1,5 @@
 import {useEffect,useState} from 'react';
-import {site,categories,books} from './content';
+import {site,categories,books,bundle} from './content';
 import Pic from './Pic';
 import HomeFx from './Home';
 import Footer from './Footer';
@@ -17,7 +17,7 @@ function Form({label,message}){
   try{const r=await fetch(site.formEndpoint,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});if(!r.ok)throw 0;f.reset();set('Thank you. We received it.')}catch{set('That did not send. Please try again.')}};
  return <form onSubmit={send}><input name="email" type="email" required placeholder="Your email" aria-label="Your email"/>{message&&<><select name="topic" aria-label="Topic"><option>Customer support</option><option>Partnership or collaboration</option></select><textarea name="message" rows="5" required placeholder="Your message" aria-label="Your message"/></>}<button className="btn">{label}</button><p role="status">{state}</p></form>}
 const Home=()=><HomeFx
- featured={<Section title="Our ebooks" more="#/ebooks"><div className="grid">{books.map(b=><Card key={b.id} b={b}/>)}</div></Section>}
+ featured={<><Section title="Our ebooks" more="#/ebooks"><div className="grid">{books.map(b=><Card key={b.id} b={b}/>)}</div></Section><Section title="The Complete Collection" tint><p>All six illustrated guides in one collection for {bundle.price}.</p><a className="btn" href={bundle.whopUrl}>Get all six guides</a></Section></>}
  latest={null}
  news={null}/>;
 function Library({initial}){

@@ -64,3 +64,14 @@ learn:['How to set a direction and design habits that fit a difficult week','How
 audience:'Adults who want kinder, practical systems for goals, habits and time.',
 chapters:['Goals and Direction','Habits That Last','Time and Attention Systems','Planning Your Week','Designing Your Environment','Learning New Skills','Work and Money Basics','Body Basics and Energy','Identity and Standards','Tracking Progress and Reviews','Setbacks and Restarting','Practical Plans and Exercises','Glossary','Sources & Further Reading'],
 pages:'65',cover:'/images/cover-personal-development.jpg'});
+
+books.push({id:'boundaries-without-guilt',cat:'growth',format:'PDF',price:'$4.99',whopUrl:'https://whop.com/the-people-manual/boundaries-without-guilt-8b/',
+title:'Boundaries Without Guilt',
+subtitle:'Say no clearly, protect your time and energy, and handle pushback without war.',
+short:'Practical boundaries at work, with family and in relationships, with scripts for hard moments.',
+description:'A practical illustrated guide to why saying yes is costing you, the guilt trap, boundaries at work and with difficult bosses, family boundaries without war, boundaries in relationships, saying no clearly, and what to do when people push back. Includes scripts for hard moments, rest and privacy, repair after conflict, and a boundary toolkit.',
+learn:['Why saying yes is costing you and how the guilt trap works','Boundaries at work, with family and in relationships','Scripts for saying no clearly and handling pushback'],
+audience:'Adults who want to protect their time and energy without damaging the relationships that matter.',
+chapters:['Why saying yes is costing you','The guilt trap','Boundaries at work','Difficult bosses and coworkers','Family boundaries without war','Boundaries in relationships','Saying no clearly','When people push back','Scripts for hard moments','Rest, privacy and your phone','Repair after conflict','Your boundary toolkit'],
+pages:'52',cover:'/images/growth.jpg',also:['communication','psychology']});
+export const bundle={title:'The People Manual: The Complete Collection',guides:6,price:'$19.99',copy:'All six illustrated guides in one collection.',whopUrl:'https://whop.com/the-people-manual/people-manual-complete-collection/'};

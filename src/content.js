@@ -73,5 +73,5 @@ description:'A practical illustrated guide to why saying yes is costing you, the
 learn:['Why saying yes is costing you and how the guilt trap works','Boundaries at work, with family and in relationships','Scripts for saying no clearly and handling pushback'],
 audience:'Adults who want to protect their time and energy without damaging the relationships that matter.',
 chapters:['Why saying yes is costing you','The guilt trap','Boundaries at work','Difficult bosses and coworkers','Family boundaries without war','Boundaries in relationships','Saying no clearly','When people push back','Scripts for hard moments','Rest, privacy and your phone','Repair after conflict','Your boundary toolkit'],
-pages:'52',cover:'/images/growth.jpg',also:['communication','psychology']});
+pages:'52',cover:'/images/cover-boundaries-without-guilt.svg',also:['communication','psychology']});
 export const bundle={title:'The People Manual: The Complete Collection',guides:6,price:'$19.99',copy:'All six illustrated guides in one collection.',whopUrl:'https://whop.com/the-people-manual/people-manual-complete-collection/'};

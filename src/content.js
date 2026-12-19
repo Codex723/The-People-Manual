@@ -74,4 +74,14 @@ learn:['Why saying yes is costing you and how the guilt trap works','Boundaries 
 audience:'Adults who want to protect their time and energy without damaging the relationships that matter.',
 chapters:['Why saying yes is costing you','The guilt trap','Boundaries at work','Difficult bosses and coworkers','Family boundaries without war','Boundaries in relationships','Saying no clearly','When people push back','Scripts for hard moments','Rest, privacy and your phone','Repair after conflict','Your boundary toolkit'],
 pages:'52',cover:'/images/cover-boundaries-without-guilt-v2.svg',also:['communication','psychology']});
-export const bundle={title:'The People Manual: The Complete Collection',guides:6,price:'$19.99',copy:'All six illustrated guides in one collection.',whopUrl:'https://whop.com/the-people-manual/people-manual-complete-collection/'};
+
+books.push({id:'marriage-without-resentment',cat:'marriage',format:'PDF',price:'$4.99',whopUrl:'https://whop.com/the-people-manual/marriage-without-resentment/',
+title:'Marriage Without Resentment',
+subtitle:'Why couples drift, how silent scorekeeping starts, and how to talk again without making your partner the enemy.',
+short:'Why closeness fades, silent scorekeeping, unequal effort, desire differences and repair, with scripts for hard talks.',
+description:'A practical illustrated guide for married and long-term couples who still care about each other but feel distant, keep silent score, or keep having the same fight. It covers why closeness fades, unequal effort, intimacy after stress and kids, desire differences, daily rituals and repair without a fight, with scripts for hard talks and a 30-day practice. Educational guide, not therapy, and no outcomes are guaranteed.',
+learn:['How resentment and silent scorekeeping quietly build','How to share effort fairly and talk about desire differences','Scripts for hard talks, repair and a 30-day practice'],
+audience:'Married and long-term couples who want practical ways back to closeness.',
+chapters:['Why this book','How to use this book','Why closeness fades','Silent scorekeeping','Unequal effort','Intimacy after stress and kids','Desire differences','Daily rituals','Repair without a fight','Scripts for hard talks','A 30-day practice','A last word'],
+pages:'33',cover:'/images/cover-marriage-without-resentment.svg',also:['relationships','communication']});
+export const bundle={title:'The People Manual: The Complete Collection',guides:7,price:'$19.99',copy:'All seven illustrated guides in one collection.',whopUrl:'https://whop.com/the-people-manual/people-manual-complete-collection/'};
